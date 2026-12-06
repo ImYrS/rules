@@ -1,0 +1,14 @@
+#!name= 信银国际优化
+#!desc= 移除日志上报，强制直连
+#!icon= https://www.cncbinternational.com/personal/e-banking/inmotion/images/inmotion_logo.png
+#!author= ImYrS
+#!category= 功能增强
+
+[Rule]
+DOMAIN-SUFFIX,cncbinternational.com,DIRECT
+
+[Map Local]
+^https://maas\.cncbinternational\.com:8002/loggw/logUpload\.do(?:\?|$) data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+
+[MITM]
+hostname = %APPEND% maas.cncbinternational.com:8002
