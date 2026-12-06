@@ -1,5 +1,5 @@
 #!name= 信银国际优化
-#!desc= 移除日志上报，强制直连
+#!desc= 移除日志上报，屏蔽更新检查，强制直连
 #!icon= https://www.cncbinternational.com/personal/e-banking/inmotion/images/inmotion_logo.png
 #!author= ImYrS
 #!tag = 功能增强
@@ -8,5 +8,8 @@
 URL-REGEX,"https://maas.cncbinternational.com:8002/loggw/logUpload.do",REJECT-DICT-NO-DROP
 DOMAIN-SUFFIX,cncbinternational.com,DIRECT
 
+[Script]
+http-request ^https://mgs\.cncbinternational\.com:8001/mgw\.htm(?:\?|$) script-path=https://raw.githubusercontent.com/ImYrS/rules/refs/heads/main/plugins/cncbi/block_update.js, requires-body=false, timeout=10, tag=信银国际屏蔽更新
+
 [MITM]
-hostname = maas.cncbinternational.com
+hostname = maas.cncbinternational.com, mgs.cncbinternational.com
