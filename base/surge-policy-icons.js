@@ -8,6 +8,7 @@ const iconPaths = new Map([
   ["Bilibili", "03CNSoft/bilibili.png"],
   ["Other Media", "05icon/play.png"],
   ["Apple", "03CNSoft/apple(1).png"],
+  ["APNs", "03CNSoft/apple(1).png"],
   ["Google FCM", "04ProxySoft/google(1).png"],
   ["Microsoft", "03CNSoft/microsoft.png"],
   ["Steam", "03CNSoft/steam(2).png"],
