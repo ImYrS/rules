@@ -1,0 +1,8 @@
+#!name= 农业银行直连
+#!desc= 农业银行官方域名直连
+#!author= ImYrS
+#!category= 功能增强
+
+[Rule]
+DOMAIN-SUFFIX,abchina.com.cn,DIRECT
+DOMAIN-SUFFIX,abchina.com,DIRECT
