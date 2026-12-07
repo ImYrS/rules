@@ -2,9 +2,9 @@
 cncbjbgp01.224837439.xyz=c79983ae-59f7-11f1.224837439.xyz
 cncgzbgp01.224837439.xyz=c79983ae-59f7-11f2.224837439.xyz
 cncshbgp01.224837439.xyz=c79983ae-59f7-11f3.224837439.xyz
-11612bj3-b76c.aws-agent.biz=06996bj6-79x5.apt-agent.com
-b76c5sh0-fde6.aws-agent.biz=08233sh6-12d1.apt-agent.com
-fde63gz6-1y61.aws-agent.biz=09571gz6-86k1.apt-agent.com
+11612bj3-b76c.aws-agent.biz=76996bj6-09x5.apt-agent.com
+b76c5sh0-fde6.aws-agent.biz=18233sh6-02d1.apt-agent.com
+fde63gz6-1y61.aws-agent.biz=89571gz6-06k1.apt-agent.com
 cncbjbgp01.169cdn-agent.com=c79983ae-59f7-11f1.169cdn-agent.com
 cncgzbgp01.169cdn-agent.com=c79983ae-59f7-11f2.169cdn-agent.com
 cncshbgp01.169cdn-agent.com=c79983ae-59f7-11f3.169cdn-agent.com
