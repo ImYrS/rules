@@ -51,3 +51,20 @@ $content = ($content ?? $files[0]).replace(/^[^\r\n]+/gm, (line) => {
     ? line.replace(existingIcon, option)
     : line.trimEnd() + option;
 });
+
+const request = typeof $options === "undefined" ? undefined : $options?._req;
+if (request?.path?.startsWith("/share/file/")) {
+  const name = request.params?.name;
+  const token = request.query?.token;
+  if (typeof name !== "string" || !name || typeof token !== "string" || !token) {
+    throw new Error("分享请求缺少文件名或 token");
+  }
+
+  const managedConfig = /^#!MANAGED-CONFIG[ \t]+\S+/;
+  if (!managedConfig.test($content)) {
+    throw new Error("配置首行缺少 #!MANAGED-CONFIG 或更新地址");
+  }
+
+  const shareUrl = `https://sub.lyi.hk/share/file/${encodeURIComponent(name)}?token=${encodeURIComponent(token)}`;
+  $content = $content.replace(managedConfig, `#!MANAGED-CONFIG ${shareUrl}`);
+}
