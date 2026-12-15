@@ -91,10 +91,6 @@ proxy-providers:
     override:
       additional-prefix: '机场转 '
       dialer-proxy: '🇺🇲 US'
-    health-check:
-      enable: true
-      url: https://www.gstatic.com/generate_204
-      interval: 300
 {% endif %}
 
 proxy-groups: ~
