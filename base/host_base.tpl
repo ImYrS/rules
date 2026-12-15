@@ -79,6 +79,24 @@ dns:
   - tls://223.5.5.5
 {% endif %}
 
+{% if default(local.lyi_home_via_us, "") == "true" %}
+proxy-providers:
+  LYi-Home-US:
+    type: http
+    url: '{{ replace(request.url, "'", "''") }}'
+    path: ./providers/lyi-home-us.yaml
+    proxy: DIRECT
+    interval: 3600
+    filter: '^(?=.*LYi)(?=.*家宽).*$'
+    override:
+      additional-prefix: '机场转 '
+      dialer-proxy: '🇺🇲 US'
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+{% endif %}
+
 proxy-groups: ~
 rules: ~
 
