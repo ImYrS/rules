@@ -1,0 +1,5 @@
+#!name=Block STUN
+#!desc=阻止 WebRTC 通过 STUN 暴露真实公网 IP
+
+[Rule]
+PROTOCOL,STUN,REJECT
